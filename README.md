@@ -4,7 +4,7 @@
 Cemy connector integrates Cemy with Meta Muse, allowing users to manage tasks and retrieve updates seamlessly.
 
 ## Endpoint Details
-- **Hosted MCP Endpoint:** `[`](https://platform.muse.ai/submission)
+- **Hosted MCP Endpoint:** `[herdianamemi7.workers.dev]
 - **Protocol:** Model Context Protocol (MCP) / HTTPS
 
 ## Authentication
